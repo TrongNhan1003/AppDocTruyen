@@ -1,0 +1,83 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#e3d7bf">
+
+    <!-- ImageView for story cover -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="fitCenter" />
+
+    <!-- Text views for story details -->
+    <TextView
+        android:id="@+id/textViewName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/textViewStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/textViewCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/textViewChaptersLatest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp" />
+
+    <!-- LinearLayout for buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <!-- Button "Xem từ đầu" -->
+        <Button
+            android:id="@+id/buttonStartFromBeginning"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xem từ đầu"
+            android:backgroundTint="#5a6f70"
+            android:textColor="#faf7f0"
+            android:onClick="onStartFromBeginningClicked"
+            android:padding="15dp"
+            android:layout_marginEnd="60dp" />
+
+        <!-- Button "Xem mới nhất" -->
+        <Button
+            android:id="@+id/buttonLatestChapter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#5a6f70"
+            android:textColor="#faf7f0"
+            android:text="Xem mới nhất"
+            android:onClick="onLatestChapterClicked"
+            android:padding="15dp" />
+
+    </LinearLayout>
+
+    <!-- ListView for chapters -->
+    <ListView
+        android:id="@+id/listViewChapters"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null"
+        android:dividerHeight="0dp" />
+
+</LinearLayout>

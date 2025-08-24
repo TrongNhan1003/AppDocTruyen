@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AppDocTruyen</string>
+    <string name="image_content_description">Cover Image</string>
+    <string-array name="story_types">
+        <item>truyen-moi</item>
+        <item>sap-ra-mat</item>
+        <item>dang-phat-hanh</item>
+        <item>hoan-thanh</item>
+    </string-array>
+    <string name="heart_icon">Heart icon</string>
+</resources>
